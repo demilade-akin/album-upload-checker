@@ -55,6 +55,10 @@ reports/   data_report/ (submitted, frozen: never edit), final_report/ (NeurIPS 
 - Cite each source once, at first mention.
 - Course documents (instructions, rubrics) stay out of the public repo.
 
+## Design
+Any HTML page or visual output follows DESIGN.md and uses assets/style.css. Check the result with Playwright
+screenshots before reporting back.
+
 ## Still to do
 1. Report: draft every section from `results/` (currently a skeleton). Table slots need `.tex` tables in
    `reports/final_report/tables/`. Remove or generate the missing `dataset_overview.pdf` slot.
