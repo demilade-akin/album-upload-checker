@@ -14,3 +14,6 @@ __pycache__/
 
 # Results browser (depends on data/images, rebuild with scripts/14_results_browser.py)
 /results/browser/
+
+# Demo app screenshots (scripts/15_demo_app.py)
+/results/demo/
