@@ -11,3 +11,6 @@ __pycache__/
 /.idea/
 
 /reports
+
+# Results browser (depends on data/images, rebuild with scripts/14_results_browser.py)
+/results/browser/
